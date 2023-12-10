@@ -1,8 +1,10 @@
-1. Give each comic a unique UUID (good idea, currently only using domain name as the unique identifier which is bad)
+FIrst step: Give each comic a unique UUID (good idea, currently only using domain name as the primary key which is bad)
+
+Versioning options:
 2. Keep version number logged (may diverge, a version number alone does not guarantee much)
 3. Keep a blockchain style change log to show proof of history and detect divergences. The amount of data may go out of control, unsure
 
-For the first version to include sync I think I will just do option 1.
+For the first version to include sync I think I will skip versioning, possibly to be added in the future.
 
 # Migration strategy
 Basically two options:
@@ -19,4 +21,4 @@ No complications
 Risk of getting two duplicate comics. No risk of data loss.
 
 ## User Duplicates profile later on after UUIDs generated
-Could lead to data loss. This is where a versioning method would be useful.
+Could lead to data loss. This is where a versioning method would be useful but a much bigger piece of work.
